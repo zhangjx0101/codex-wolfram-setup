@@ -2,7 +2,7 @@
 
 # Codex x Wolfram Engine
 
-<img src="assets/codex-wolfram-engine.svg" alt="Codex x Wolfram Engine" width="100%" />
+<img src="assets/Codex-wolfram.png" alt="Codex x Wolfram Engine" width="100%" />
 
 将 Wolfram Engine 集成到 Codex，为学术研究和符号推导提供更稳定的本地计算能力。
 

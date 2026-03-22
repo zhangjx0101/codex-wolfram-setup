@@ -2,17 +2,27 @@
 
 # Codex x Wolfram Engine
 
-<img src="assets/Codex-wolfram.png" alt="Codex x Wolfram Engine" width="100%" />
+<img src="assets/Codex-wolfram.png" alt="Codex x Wolfram Engine" width="82%" />
 
 将 Wolfram Engine 集成到 Codex，为学术研究和符号推导提供更稳定的本地计算能力。
 
-![Wolfram Engine](https://img.shields.io/badge/wolfram-engine%2014.3-4B5563?style=for-the-badge)
-![Codex](https://img.shields.io/badge/AI-codex-0F6CBD?style=for-the-badge)
-![Compatible](https://img.shields.io/badge/compatible-local%20terminal-1D9A6C?style=for-the-badge)
-![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-6B7280?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-EAB308?style=for-the-badge)
+[![Wolfram Engine](https://img.shields.io/badge/WOLFRAM-ENGINE%2014.3-4B5563?style=for-the-badge&labelColor=525252)](https://www.wolfram.com/engine/)
+[![Codex](https://img.shields.io/badge/AI-CODEX-0F6CBD?style=for-the-badge&labelColor=525252)](https://openai.com/codex/)
+[![Compatible](https://img.shields.io/badge/COMPATIBLE-LOCAL%20TERMINAL-1D9A6C?style=for-the-badge&labelColor=525252)](#basic-usage-with-codex)
+[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-6B7280?style=for-the-badge&labelColor=525252)](#what-you-need)
+[![License](https://img.shields.io/badge/LICENSE-MIT-EAB308?style=for-the-badge&labelColor=525252)](./LICENSE)
 
-为什么需要 • 对比 Mathematica • 安装步骤 • 调用方式 • 工作流示例 • 已知问题
+[为什么需要](#why-this-setup-matters)
+•
+[对比 Mathematica](#wolfram-engine-vs-mathematica)
+•
+[安装步骤](#installation-and-activation)
+•
+[调用方式](#basic-usage-with-codex)
+•
+[工作流示例](#best-practices-for-codex-workflows)
+•
+[已知问题](#important-command-line-caveats)
 
 </div>
 

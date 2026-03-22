@@ -12,6 +12,8 @@
 [![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-6B7280?style=for-the-badge&labelColor=525252)](#what-you-need)
 [![License](https://img.shields.io/badge/LICENSE-MIT-EAB308?style=for-the-badge&labelColor=525252)](./LICENSE)
 
+[English](./README.md) • [中文版](./README.zh-CN.md)
+
 [为什么需要](#why-this-setup-matters)
 •
 [对比 Mathematica](#wolfram-engine-vs-mathematica)
@@ -458,6 +460,54 @@ That structure is enough for:
 You can tell Codex something like:
 
 > Wolfram Engine is installed locally and can be called through `D:\Wolf\wolframscript.exe`. For symbolic derivation, simplification, solving, TeX export, and figure export, prefer Wolfram over raw reasoning. Use `.wl` files for long derivations and keep logs when verification matters.
+
+---
+
+## GitHub push summary for Codex
+
+One practical lesson from this project is that GitHub operations in Codex depend heavily on execution context.
+
+### Why the push finally worked
+
+The main issue was not that GitHub was unavailable on the machine. The real issue was that sandboxed commands could not fully access the local authenticated context.
+
+Earlier failures showed up as:
+
+- `gh auth status` appearing invalid
+- `git ls-remote` failing to read usable credentials
+- authenticated git commands not seeing the same local Windows account context
+
+The push succeeded once GitHub-related commands were run through elevated execution, which allowed Codex to use the real local credential chain.
+
+### What to do in the future
+
+For future Codex sessions, split the workflow into two parts:
+
+- normal workspace editing: write files, restructure docs, initialize the local repo
+- elevated GitHub operations: run `gh auth status`, `gh repo create`, `git ls-remote`, and `git push`
+
+If Git warns about `dubious ownership`, add the repository as a safe directory:
+
+```powershell
+git config --global --add safe.directory D:/path/to/repo
+```
+
+### Recommended publish workflow
+
+1. Prepare `README.md` locally.
+2. Create a clean standalone repository folder.
+3. Run `git init`, `git add`, and the first `git commit`.
+4. Use elevated execution for GitHub-authenticated commands.
+5. Create the remote repository.
+6. Push with `git push`.
+
+### Suggested instruction for future sessions
+
+You can tell Codex this directly:
+
+> For GitHub operations such as `gh auth status`, `gh repo create`, and `git push`, use elevated execution so the commands can access my real local GitHub credentials.
+
+That one sentence usually prevents most repeated authentication confusion.
 
 ---
 

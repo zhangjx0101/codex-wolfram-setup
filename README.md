@@ -1,6 +1,20 @@
+<div align="center">
+
 # Codex x Wolfram Engine
 
-Guide for integrating Wolfram Engine with Codex so symbolic computation, formula verification, TeX generation, and figure export can be handled inside a local research workflow.
+<img src="assets/codex-wolfram-engine.svg" alt="Codex x Wolfram Engine" width="100%" />
+
+将 Wolfram Engine 集成到 Codex，为学术研究和符号推导提供更稳定的本地计算能力。
+
+![Wolfram Engine](https://img.shields.io/badge/wolfram-engine%2014.3-4B5563?style=for-the-badge)
+![Codex](https://img.shields.io/badge/AI-codex-0F6CBD?style=for-the-badge)
+![Compatible](https://img.shields.io/badge/compatible-local%20terminal-1D9A6C?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-6B7280?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-EAB308?style=for-the-badge)
+
+为什么需要 • 对比 Mathematica • 安装步骤 • 调用方式 • 工作流示例 • 已知问题
+
+</div>
 
 Reference pattern:
 

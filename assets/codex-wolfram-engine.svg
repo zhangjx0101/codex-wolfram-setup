@@ -1,0 +1,33 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="1480" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8ED"/>
+      <stop offset="1" stop-color="#F7FAFF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#D92D20"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="80" width="1240" height="320" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="24" flood-color="#1F2937" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="118" fill="#111827"/>
+  <path d="M247 303C277 239 344 208 418 224C380 236 353 254 337 278C366 281 391 296 412 323C350 314 303 320 272 342L247 303Z" fill="white"/>
+  <path d="M230 360C294 387 400 385 480 338C438 389 334 420 243 396L230 360Z" fill="#E31B23"/>
+  <circle cx="274" cy="219" r="16" fill="#F59E0B"/>
+  <path d="M620 195H1330" stroke="#D1D5DB" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="560" y="128" width="816" height="204" rx="24" fill="white" fill-opacity="0.56"/>
+  </g>
+  <text x="610" y="242" fill="#20242D" font-size="64" font-family="Segoe UI, Arial, sans-serif" font-weight="700">
+    Codex x Wolfram Engine
+  </text>
+  <path d="M620 286H1320" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1348" cy="286" r="11" fill="#EF2D1D"/>
+  <text x="613" y="334" fill="#4B5563" font-size="28" font-family="Segoe UI, Arial, sans-serif">
+    Local symbolic computation workflow for Codex on Windows
+  </text>
+</svg>
